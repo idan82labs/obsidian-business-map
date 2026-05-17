@@ -1,0 +1,18 @@
+{
+  "name": "obsidian-business-map",
+  "version": "0.1.0",
+  "description": "Bootstrap an Obsidian vault that maps your business from Gmail, Calendar, and Drive. Produces a relational knowledge graph plus business-specific skills derived from your actual work history.",
+  "author": {
+    "name": "Idan Tal",
+    "url": "https://82labs.com"
+  },
+  "homepage": "https://github.com/idan82labs/obsidian-business-map",
+  "license": "MIT",
+  "keywords": [
+    "obsidian",
+    "second-brain",
+    "knowledge-graph",
+    "karpathy-llm-wiki",
+    "agents"
+  ]
+}

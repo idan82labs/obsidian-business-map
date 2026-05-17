@@ -1,0 +1,30 @@
+{
+  "name": "82labs",
+  "owner": {
+    "name": "Idan Tal",
+    "url": "https://82labs.com"
+  },
+  "description": "Skills from 82Labs for building agent-native businesses with Obsidian, Gmail, Calendar, and Drive as the substrate.",
+  "version": "0.1.0",
+  "plugins": [
+    {
+      "name": "obsidian-business-map",
+      "source": "./plugins/obsidian-business-map",
+      "description": "One-shot bootstrap of an Obsidian vault that maps your business — clients, projects, people, recurring topics, and personal communication style — by extracting entities from Gmail, Calendar, and Drive into a Karpathy LLM Wiki pattern with a CLAUDE.md schema. Also generates business-specific skills derived from the vault.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "obsidian",
+        "second-brain",
+        "agents",
+        "knowledge-management",
+        "memory",
+        "gmail",
+        "calendar",
+        "drive",
+        "karpathy-llm-wiki"
+      ],
+      "strict": false
+    }
+  ]
+}
